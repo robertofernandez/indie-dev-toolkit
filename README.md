@@ -28,9 +28,11 @@ Each utility should solve a specific problem without requiring developers to ado
 
 ### Image and asset processing
 
+ImageToolkit provides standalone utilities for preparing game images and graphical assets.
+
 | Tool | Description | Status |
 |---|---|---|
-| Grayscale Generator | High-quality grayscale image conversion with configurable tonal adjustments and alpha channel preservation. Useful for locked achievement icons and disabled UI assets. | In development |
+| [Grayscale Generator](tools/image-toolkit/README.md) | Batch PNG grayscale conversion with tonal adjustments and alpha preservation for locked achievements and disabled UI assets. | Available |
 
 More utilities will be added as the project evolves.
 
